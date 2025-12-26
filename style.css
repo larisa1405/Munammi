@@ -1,0 +1,263 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box; 
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    z-index: 100;
+}
+
+.title {
+  text-decoration: none;
+  justify-content: left;
+  font-weight: bold;
+  color: #3b0d2b;
+}
+
+.title:hover{
+    color: #e9b9d8;
+}
+
+.section {
+  scroll-margin-top: 80px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  height: 100vh;          
+  width: 100%;
+}
+
+.column1, .column2 {
+  flex: 1;                 
+  position: relative;
+}
+
+.column1 {
+  flex: 3;
+  overflow: hidden;        
+}
+
+.cake-image {
+  position: absolute;      
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      
+  z-index: 0;
+}
+
+.column2 {
+  display: flex;
+  background-color:rgb(241, 236, 229);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  z-index: 1;              
+}
+
+.loggo {
+  width: 110px;
+  border-radius: 50%;
+}
+
+.buy-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #311d2a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+}
+
+.buy-button:hover {
+  background: #5f96c4;
+}
+
+.category {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.welcome{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+.category a {
+  text-decoration: none;
+  color: #68425a;
+}
+
+.section-title{
+     margin-top: 110px;
+}
+
+.h2-about {
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    color: #68425a;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;  
+    align-items: center;
+    gap: 40px;               
+    margin: 0 50px;          
+    flex-wrap: wrap;    
+    margin-bottom: 230px;       
+}
+
+.about-content p {
+    max-width: 500px;   
+    text-align: center;;      
+}
+
+.about-img {
+    height: 200px;
+    width: 250px;
+    border-radius: 60%;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.cake-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  width: 180px;       
+  height: 260px;       
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+.cake-card:hover {
+  transform: translateY(-6px);
+}
+
+.cake-product {
+  width: 100%;
+  height: 140px;       
+  object-fit: cover;   
+  display: block;
+}
+
+.product-name {
+  font-size: 18px;
+  margin: 12px 0 6px;
+  color: #333;
+}
+
+.product-price {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.contact-content,
+.location {
+  color: #68425a;
+  margin-bottom: 250px;
+}
+
+.site-footer {
+  background: #f1ece5;
+  color: rgb(85, 82, 79);
+  padding: 8px 40px;            
+  text-align: center;
+  position: relative;
+  z-index: 5;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap; 
+}
+
+.footer-links a {
+    display: flex;       
+    align-items: center; 
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+    gap: 5px; 
+    color: rgb(85, 82, 79);
+}
+
+.footer-links a:hover{
+    color: #1d1c1c;
+}
+
+.icon-footer {
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+}
+
+.footer {
+  padding: 20px;
+  background: #f1ece5;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .product-grid {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .cake-card {
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+  }
+}
